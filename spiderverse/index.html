@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Полина Барашева</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=Oswald:wght@500;600;700&family=Russo+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=17" />
+  </head>
+  <body>
+    <!-- Scroll-driven sticky stage (plays like a video as you scroll) -->
+    <div class="scroll-track">
+      <div class="stage">
+        <!-- SCENE 0: RED HALFTONE + WEB + DIAGONAL RIBBON + PORTRAIT -->
+        <section class="scene s0" id="s0">
+          <!-- Corner chrome scoped to hero scene only -->
+          <header class="hud hud--top">
+            <button type="button" class="hud-name" data-jump="0">
+              <span>ПОЛИНА</span>
+              <span>БАРАШЕВА</span>
+            </button>
+            <nav class="hud-nav" aria-label="Разделы">
+              <button type="button" data-jump="0.38">О СЕБЕ</button>
+              <button type="button" data-jump="0.68">ПОДХОД</button>
+              <button type="button" data-jump="0.96">КОНТАКТЫ</button>
+            </nav>
+          </header>
+
+          <div class="hud hud--bottom">
+            <a href="https://t.me/polinaamaalina" target="_blank" rel="noreferrer" class="hud-link">TELEGRAM</a>
+            <span class="hud-hint" id="scroll-hint">ЛИСТАЙ ВНИЗ ↓</span>
+          </div>
+          <div class="s0-bg" aria-hidden="true">
+            <div class="s0-halftone"></div>
+            <svg class="s0-web" viewBox="0 0 320 320">
+              <g fill="none" stroke="rgba(245,240,232,0.52)" stroke-width="1.6">
+                <line x1="320" y1="0" x2="0" y2="30" />
+                <line x1="320" y1="0" x2="25" y2="155" />
+                <line x1="320" y1="0" x2="125" y2="265" />
+                <line x1="320" y1="0" x2="265" y2="320" />
+                <path d="M240 8 Q218 55 245 98 Q270 128 312 136" />
+                <path d="M162 15 Q132 102 176 172 Q220 225 298 242" />
+                <path d="M84 22 Q45 148 106 244 Q172 298 276 314" />
+              </g>
+            </svg>
+            <span class="lug-tag lt1">PORTFOLIO</span>
+            <span class="lug-tag lt2">ISSUE 01</span>
+            <span class="lug-tag lt3">ART / DIR</span>
+            <div class="s0-ribbon"></div>
+          </div>
+
+          <!-- Viewfinder registration crosshairs -->
+          <div class="vf" aria-hidden="true">
+            <span class="vf-h top"></span>
+            <span class="vf-h bot"></span>
+            <span class="vf-v lft"></span>
+            <span class="vf-v rgt"></span>
+            <span class="vf-p tl">+</span>
+            <span class="vf-p tr">+</span>
+            <span class="vf-p bl">+</span>
+            <span class="vf-p br">+</span>
+          </div>
+
+          <div class="s0-portrait" id="s0-portrait">
+            <img src="assets/hero-cutout.png" alt="Портрет" />
+          </div>
+
+          <div class="s0-title" id="s0-title">
+            <h1>АРТ-ДИРЕКТОР</h1>
+          </div>
+        </section>
+
+        <!-- SCENE 1: NOTEBOOK PAPER UNFOLDS + SPEECH BUBBLE + TAPED POLAROID -->
+        <section class="scene s1" id="s1">
+          <div class="s1-sheet" id="s1-sheet">
+            <div class="s1-paper" aria-hidden="true"></div>
+            <img src="assets/spidey-sketch.jpg" alt="" class="s1-spidey" aria-hidden="true" />
+            <div class="s1-inner">
+              <div class="s1-left" id="s1-left">
+                <h2>РЕЗКИЙ ВКУС.<br />СМЕЛЫЙ КАДР.</h2>
+                <div class="s1-rule" id="s1-rule"></div>
+                <p>
+                  Живой характер, смелый цвет и свой собственный ритм. Каждый проект —
+                  как отдельный кадр, который хочется остановить и разглядывать.
+                </p>
+              </div>
+
+              <figure class="polaroid" id="s1-polaroid">
+                <span class="tape" aria-hidden="true"></span>
+                <img src="assets/source.jpg" alt="Оригинальное фото" />
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 2: COBALT BLUEPRINT + FLYING PAPER PLANE -->
+        <section class="scene s2" id="s2">
+          <div class="s2-waves" aria-hidden="true"></div>
+          <svg class="paper-plane" id="paper-plane" viewBox="0 0 120 64" aria-hidden="true">
+            <polygon points="0,42 120,4 58,44" fill="#f5f0e8" stroke="#0d1738" stroke-width="2" />
+            <polygon points="58,44 120,4 78,60" fill="#dcd3c4" stroke="#0d1738" stroke-width="2" />
+            <polygon points="58,44 78,60 52,54" fill="#b91c2b" stroke="#0d1738" stroke-width="2" />
+          </svg>
+          <div class="s2-inner s2-split">
+            <div class="s2-rows">
+              <div class="s2-row" id="r1">
+                <em>01</em>
+                <h3>БЕЗ СКУКИ</h3>
+                <p>Каждый кадр, цвет и шрифт работают на характер, а не на галочку.</p>
+              </div>
+              <div class="s2-row" id="r2">
+                <em>02</em>
+                <h3>ТОЧНЫЙ РИТМ</h3>
+                <p>Движение и пауза чередуются так, чтобы хотелось смотреть до конца.</p>
+              </div>
+              <div class="s2-row" id="r3">
+                <em>03</em>
+                <h3>СМЕЛЫЙ КОНТРАСТ</h3>
+                <p>Красный, чёрный, бумага, кобальт и ничего лишнего.</p>
+              </div>
+            </div>
+            <figure class="s2-photo">
+              <span class="tape" aria-hidden="true"></span>
+              <img src="assets/hoodie.jpg" alt="Фото в худи" />
+            </figure>
+          </div>
+        </section>
+
+        <!-- SCENE 3: WARM MAP PAPER FINALE -->
+        <section class="scene s3" id="s3">
+          <div class="s3-map" aria-hidden="true"></div>
+          <div class="s3-inner" id="s3-inner">
+            <h2>ЕСТЬ ИДЕЯ?<br />ПИШИ НАПРЯМУЮ.</h2>
+            <a href="https://t.me/polinaamaalina" target="_blank" rel="noreferrer" class="cta-stamp">@polinaamaalina ↗</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <script src="script.js?v=14"></script>
+  </body>
+</html>
