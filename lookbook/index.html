@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Имя Фамилия</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Onest:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=11" />
+  </head>
+  <body>
+    <div class="scroll-track">
+      <div class="stage">
+        <!-- SCENE 0: LILAC HERO + CUTOUT + TITLE -->
+        <section class="scene s0" id="s0">
+          <header class="hud hud--top">
+            <button type="button" class="hud-name" data-jump="0">
+              <span>имя</span>
+              <span>фамилия</span>
+            </button>
+            <nav class="hud-nav" aria-label="Меню">
+              <button type="button" data-jump="0.38">о себе</button>
+              <button type="button" data-jump="0.68">подход</button>
+              <button type="button" data-jump="0.96">контакты</button>
+            </nav>
+          </header>
+
+          <div class="hud hud--bottom">
+            <button type="button" class="hud-link" data-jump="0.96">контакты</button>
+            <span class="hud-hint" id="scroll-hint">листай вниз ↓</span>
+          </div>
+
+          <div class="vf" aria-hidden="true">
+            <span class="vf-h top"></span>
+            <span class="vf-h bot"></span>
+            <span class="vf-v lft"></span>
+            <span class="vf-v rgt"></span>
+            <span class="vf-p tl">+</span>
+            <span class="vf-p tr">+</span>
+            <span class="vf-p bl">+</span>
+            <span class="vf-p br">+</span>
+          </div>
+
+          <div class="s0-portrait" id="s0-portrait">
+            <img src="assets/hero-cutout.png" alt="Портрет" />
+          </div>
+
+          <div class="s0-title" id="s0-title">
+            <h1>стиль</h1>
+          </div>
+        </section>
+
+        <!-- SCENE 1: REAL 3D WEBGL PUFFER JACKET ZIPPING BOTTOM-TO-TOP -->
+        <section class="scene s1" id="s1">
+          <canvas class="jacket-canvas" id="jacket-canvas" aria-hidden="true"></canvas>
+          <div class="s1-sheet" id="s1-sheet">
+            <div class="s1-paper" aria-hidden="true"></div>
+            <div class="s1-inner">
+              <div class="s1-left" id="s1-left">
+                <h2>яркий вкус.<br />свой ритм.</h2>
+                <div class="s1-rule" id="s1-rule"></div>
+                <p>
+                  Лёгкая ирония, чистый цвет и живой характер без лишнего шума.
+                  Пришли имя, фамилию и пару строк о себе — сразу подставлю.
+                </p>
+              </div>
+              <figure class="polaroid" id="s1-polaroid">
+                <span class="tape" aria-hidden="true"></span>
+                <img src="assets/campaign.jpg" alt="Фото" />
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 2: BLURRED B&W BACKDROP + SHARP COLOR SLIT POSTER -->
+        <section class="scene s2 s2--slit" id="s2">
+          <img src="assets/campaign.jpg" alt="" class="slit-bg" aria-hidden="true" />
+          <div class="slit-scrim" aria-hidden="true"></div>
+          <div class="slit-layout">
+            <div class="slit-copy" id="r1">
+              <h2>стиль</h2>
+              <h3>в чём характер?</h3>
+              <p>
+                <span>смелость</span> в цвете, <span>лёгкость</span> в деталях и
+                чистый <span>баланс</span> без скучных шаблонов.
+              </p>
+            </div>
+            <div class="slit-frame" id="r2">
+              <img src="assets/campaign.jpg" alt="Портрет в фокусе" />
+            </div>
+            <div class="slit-list" id="r3">
+              <div><em>01</em><span>смелость</span></div>
+              <div><em>02</em><span>лёгкость</span></div>
+              <div><em>03</em><span>баланс</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE 3: LAVENDER FINALE -->
+        <section class="scene s3" id="s3">
+          <div class="s3-paper" aria-hidden="true"></div>
+          <div class="s3-inner" id="s3-inner">
+            <h2>на связи.</h2>
+            <button type="button" class="cta-btn" data-jump="0">наверх ↑</button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="script.js?v=11"></script>
+  </body>
+</html>
