@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Босс — Портфолио</title>
+    <meta name="description" content="Персональный сайт-портфолио." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Onest:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=3" />
+  </head>
+  <body>
+    <main id="top">
+      <!-- HERO SECTION -->
+      <section class="hero" aria-label="Главный экран">
+        <header class="corner-hud corner-hud--top" aria-label="Навигация">
+          <a href="#top" class="hud-name" id="top-link">
+            <span data-i18n="nameFirst">Андрей</span>
+            <span data-i18n="nameLast">Барашев</span>
+          </a>
+
+          <nav class="hud-nav" aria-label="Разделы сайта">
+            <a href="#about" data-i18n="navAbout">О себе</a>
+            <a href="#work" data-i18n="navWork">Деятельность</a>
+            <a href="#principles" data-i18n="navPrinciples">Подход</a>
+            <a href="#contacts" data-i18n="navContacts">Контакты</a>
+          </nav>
+        </header>
+
+        <div class="corner-hud corner-hud--bottom">
+          <div class="hud-socials" aria-label="Социальные сети">
+            <a href="#contacts" class="hud-social-link">email</a>
+          </div>
+
+          <div class="hud-lang" role="group" aria-label="Выбор языка">
+            <button type="button" class="lang-btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+
+        <div class="hero-bg-wrap" aria-hidden="true">
+          <img src="assets/sunflowers-bg.jpg" alt="" class="hero-bg" />
+          <div class="hero-scrim"></div>
+          <div class="hero-grain"></div>
+        </div>
+
+        <!-- Cut-out portrait anchored to bottom center -->
+        <div class="hero-portrait-stage" id="portrait-stage">
+          <div class="hero-portrait-mover" id="portrait-mover">
+            <img src="assets/boss-portrait.png" alt="Портрет" class="hero-portrait" />
+          </div>
+        </div>
+
+        <!-- Oversized title that slides in after the portrait -->
+        <div class="hero-title-stage" id="title-stage">
+          <div class="hero-title-mask">
+            <h1 class="hero-title" id="hero-title" data-i18n="roleTitle">директор<br />производства</h1>
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-cue" aria-label="Прокрутить ниже">
+          <span></span>
+        </a>
+      </section>
+
+      <!-- MARQUEE RIBBON -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span data-i18n="marquee1">спокойствие</span>
+          <span class="marquee-dot">✦</span>
+          <span data-i18n="marquee2">характер</span>
+          <span class="marquee-dot">✦</span>
+          <span data-i18n="marquee3">масштаб</span>
+          <span class="marquee-dot">✦</span>
+          <span data-i18n="marquee4">без суеты</span>
+          <span class="marquee-dot">✦</span>
+          <span data-i18n="marquee5">слово — дело</span>
+          <span class="marquee-dot">✦</span>
+          <span data-i18n="marquee1">спокойствие</span>
+          <span class="marquee-dot">✦</span>
+          <span data-i18n="marquee2">характер</span>
+          <span class="marquee-dot">✦</span>
+          <span data-i18n="marquee3">масштаб</span>
+          <span class="marquee-dot">✦</span>
+          <span data-i18n="marquee4">без суеты</span>
+          <span class="marquee-dot">✦</span>
+          <span data-i18n="marquee5">слово — дело</span>
+          <span class="marquee-dot">✦</span>
+        </div>
+      </div>
+
+      <!-- ABOUT (EDITORIAL SPLIT WITH PYTHON PHOTO) -->
+      <section class="section" id="about">
+        <div class="container">
+          <p class="section-eyebrow" data-i18n="aboutEyebrow">О себе</p>
+          <div class="about-grid">
+            <div class="about-copy">
+              <h2 class="section-heading reveal" data-i18n="aboutHeading">
+                Спокойствие, твёрдый характер и&nbsp;результат без лишнего шума.
+              </h2>
+              <p class="section-body reveal" data-i18n="aboutBody">
+                Никакой суеты — даже когда на плечах питон. Умение держать ситуацию в руках,
+                принимать решения с холодной головой и доводить начатое до конца. Пришлите
+                имя и реальные факты — и этот блок заиграет ещё точнее.
+              </p>
+
+              <div class="stats-row reveal">
+                <div class="stat">
+                  <span class="stat-value">100%</span>
+                  <span class="stat-label" data-i18n="stat1">хладнокровие</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-value">0</span>
+                  <span class="stat-label" data-i18n="stat2">лишних слов</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-value">24/7</span>
+                  <span class="stat-label" data-i18n="stat3">контроль ситуации</span>
+                </div>
+              </div>
+            </div>
+
+            <figure class="about-photo-card reveal" id="python-stage-card">
+              <button
+                type="button"
+                class="photo-trigger python-stage"
+                id="python-stage"
+                data-lightbox-src="assets/python.jpg"
+                data-lightbox-caption-ru="Обычный вторник: спокойствие даже с питоном на плечах"
+                data-lightbox-caption-en="Just a Tuesday: completely calm with a python on his shoulders"
+                aria-label="Открыть фото на весь экран"
+              >
+                <img
+                  src="assets/python-bg.jpg"
+                  alt=""
+                  aria-hidden="true"
+                  class="stage-layer stage-bg"
+                />
+                <span class="stage-scrim" aria-hidden="true"></span>
+                <span class="stage-cutout-wrap" aria-hidden="true">
+                  <img
+                    src="assets/python-cutout.png"
+                    alt="Портрет с питоном на плечах"
+                    class="stage-cutout"
+                  />
+                </span>
+                <span class="stage-title-wrap" aria-hidden="true">
+                  <span class="stage-title-mask">
+                    <span class="stage-title" data-i18n="stageTitle">характер</span>
+                  </span>
+                </span>
+                <span class="photo-zoom-badge" aria-hidden="true">↗</span>
+              </button>
+              <figcaption class="about-caption">
+                <span class="caption-tag" data-i18n="aboutPhotoTag">01 / ФАКТ</span>
+                <span data-i18n="aboutPhotoCaption">«Холодная голова — базовый навык»</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- WORK / INTERACTIVE ACCORDION ROWS -->
+      <section class="section section--tinted" id="work">
+        <div class="container">
+          <div class="section-header-row">
+            <p class="section-eyebrow" data-i18n="workEyebrow">Деятельность</p>
+            <p class="section-hint" data-i18n="workHint">Нажмите на пункт, чтобы раскрыть</p>
+          </div>
+
+          <div class="rows">
+            <article class="row reveal is-open">
+              <button type="button" class="row-trigger" aria-expanded="true">
+                <span class="row-index">01</span>
+                <h3 class="row-title" data-i18n="work1Title">Управление и решения</h3>
+                <p class="row-desc" data-i18n="work1Desc">
+                  Полный контроль процессов, ясная стратегия и ответственность за итог.
+                </p>
+                <span class="row-plus" aria-hidden="true"></span>
+              </button>
+              <div class="row-panel">
+                <div class="row-panel-inner">
+                  <p data-i18n="work1More">
+                    Когда остальные теряются в деталях, решения принимаются спокойно и вовремя.
+                    Чёткая постановка задачи, прозрачные сроки и понятный результат без отговорок.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="row reveal">
+              <button type="button" class="row-trigger" aria-expanded="false">
+                <span class="row-index">02</span>
+                <h3 class="row-title" data-i18n="work2Title">Команда и люди</h3>
+                <p class="row-desc" data-i18n="work2Desc">
+                  Умение собрать сильных людей и дать им понятное направление.
+                </p>
+                <span class="row-plus" aria-hidden="true"></span>
+              </button>
+              <div class="row-panel">
+                <div class="row-panel-inner">
+                  <p data-i18n="work2More">
+                    Опора на адекватность и личную ответственность. Каждый знает свою зону и
+                    понимает, за какой результат отвечает.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="row reveal">
+              <button type="button" class="row-trigger" aria-expanded="false">
+                <span class="row-index">03</span>
+                <h3 class="row-title" data-i18n="work3Title">Масштаб и порядок</h3>
+                <p class="row-desc" data-i18n="work3Desc">
+                  От идеи до стабильной работы системы — без суеты и лишних обещаний.
+                </p>
+                <span class="row-plus" aria-hidden="true"></span>
+              </button>
+              <div class="row-panel">
+                <div class="row-panel-inner">
+                  <p data-i18n="work3More">
+                    Сложные задачи разбираются на простые шаги. Вместо шума и бесконечных созвонов —
+                    выстроенный порядок, который работает сам.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+     
+      <!-- PRINCIPLES -->
+      <section class="section" id="principles">
+        <div class="container">
+          <p class="section-eyebrow" data-i18n="principlesEyebrow">Подход</p>
+          <div class="principles-grid">
+            <div class="principle reveal">
+              <div class="principle-top">
+                <span class="principle-num">I</span>
+                <span class="principle-line"></span>
+              </div>
+              <h3 data-i18n="p1Title">Слово — дело</h3>
+              <p data-i18n="p1Desc">Договорённости соблюдаются точно и в срок. Если пообещал — значит будет сделано.</p>
+            </div>
+            <div class="principle reveal">
+              <div class="principle-top">
+                <span class="principle-num">II</span>
+                <span class="principle-line"></span>
+              </div>
+              <h3 data-i18n="p2Title">Холодная голова</h3>
+              <p data-i18n="p2Desc">Решения принимаются спокойно, даже когда вокруг шторм или на шее питон.</p>
+            </div>
+            <div class="principle reveal">
+              <div class="principle-top">
+                <span class="principle-num">III</span>
+                <span class="principle-line"></span>
+              </div>
+              <h3 data-i18n="p3Title">Фокус на главном</h3>
+              <p data-i18n="p3Desc">Меньше лишних слов, больше конкретных и измеримых результатов.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTS -->
+      <section class="section section--tinted section--footer" id="contacts">
+        <div class="container">
+          <h2 class="contact-cta reveal" data-i18n="contactsHeading">
+            Есть задача?<br />Пишите напрямую.
+          </h2>
+          <div class="contact-links reveal">
+            <a href="mailto:hello@example.com" class="contact-link">hello@example.com ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FULLSCREEN LIGHTBOX -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden>
+      <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+      <div class="lightbox-content">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Закрыть">×</button>
+        <img src="" alt="" class="lightbox-img" id="lightbox-img" />
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <script src="script.js?v=3"></script>
+  </body>
+</html>
